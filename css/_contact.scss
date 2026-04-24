@@ -1,0 +1,54 @@
+@use "mixin" as m;
+
+.contact {
+  padding: 0 20px;
+
+  &__inner {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  &__content {
+
+    /* ロゴ背景 */
+    background-image: url("../img/logo-contact.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 300px;
+    padding: 110px 0;
+  }
+
+  &__logo {
+    margin-bottom: 40px;
+
+    img {
+      width: 500px;
+      opacity: 0.8;
+    }
+  }
+
+  &__links {
+    display: flex;
+    justify-content: center;
+    gap: 75px;
+    margin-top: 100px;
+  }
+
+  &__link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.4rem;
+
+    img {
+      width: 40px;
+      transition: transform 0.3s ease;
+    }
+
+    &:hover img {
+      transform: translateY(-4px);
+    }
+  }
+}

@@ -1,0 +1,106 @@
+@use "mixin" as m;
+
+.style {
+  margin: 100px auto;
+  height: auto;
+  padding: 0 40px;
+
+  .style__header {
+    padding: 20px;
+  }
+
+  .style__inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4%;
+
+    .style__item {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      overflow: hidden;
+      gap: 15px;
+      padding: 30px;
+      border-radius: 50px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+      /* スライドアップ用 */
+      opacity: 0;
+      transform: translateY(60px);
+      transition:
+        opacity 1.2s ease,
+        transform 1.2s ease,
+        box-shadow 0.4s ease;
+
+      &.is-show {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .style__image img {
+        margin-top: 50px;
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        border-radius: 10%;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+      }
+
+      .style__content {
+        .style__vol {
+          display: inline-block;
+          font-size: 0.75rem;
+          letter-spacing: 0.15em;
+          padding: 4px 10px;
+          border: 0.5px solid #8b6f6a;
+          border-radius: 999px;
+          margin-bottom: 10px;
+          color: #8b6f6a;
+        }
+
+        .style__info {
+          margin-top: 25px;
+          line-height: 2;
+          font-size: 1rem;
+          letter-spacing: 0.1em;
+          margin-bottom: 15%;
+        }
+      }
+    }
+  }
+
+  @include m.tab {
+    .style__inner {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 30px;
+
+      .style__content {
+        padding: 30px 20px;
+
+        .style__info {
+          margin-top: 40px;
+        }
+      }
+    }
+  }
+
+  @include m.sp {
+    .style__inner {
+      display: grid;
+      grid-template-columns: 1fr;
+
+      .style__item {
+        display: grid;
+        grid-template-columns: 1fr;
+        border-radius: 30px;
+
+        .style__image {
+          img {
+            margin-top: 0px;
+          }
+        }
+      }
+    }
+  }
+}

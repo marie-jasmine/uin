@@ -1,0 +1,60 @@
+@use "mixin" as m;
+
+.instagram {
+  padding: 70px 0 100px 0;
+  width: 100%;
+
+  .instagram__slider {
+    overflow: hidden;
+
+    .instagram__track {
+      display: flex;
+      gap: 30px;
+      padding: 20px 40px;
+      animation: instagram-scroll 30s linear infinite;
+
+      .instagram__item {
+        flex: 0 0 260px;
+        border-radius: 10%;
+        overflow: hidden;
+        transition:
+          transform 0.4s,
+          box-shadow 0.4s;
+
+        &:hover {
+          transform: translateY(-8px);
+          box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        img {
+          width: 100%;
+          display: block;
+        }
+
+        @include m.tab {
+          flex: 0 0 260px;
+        }
+
+        @include m.sp {
+          flex: 0 0 200px;
+        }
+      }
+    }
+  }
+
+  @include m.tab {
+    padding: 35px 0 50px 0;
+  }
+}
+
+/* 横スクロール */
+
+@keyframes instagram-scroll {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}

@@ -1,0 +1,22 @@
+$tab_bp: 768px;
+$fv_bp: 600px;
+$sp_bp: 480px;
+
+@mixin tab {
+  @media (max-width: $tab_bp) {
+    @content;
+  }
+}
+
+@mixin fv {
+  @media (max-width: $fv_bp) {
+    @content;
+  }
+}
+
+@mixin sp {
+  @media (max-width: $sp_bp) {
+    @content;
+  }
+}
+

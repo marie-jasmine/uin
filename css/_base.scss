@@ -1,0 +1,65 @@
+/*共通装飾*/
+
+html {
+  width: 100%;
+  font-size: clamp(14px, 0.7vw, 18px);
+  color: #4B3C2D;
+  scroll-behavior: smooth;
+}
+
+
+body {
+  width: 100%;
+  font-size: 100%;
+  margin: 0;
+  background-color: #fff;
+  font-family: "Noto Serif JP", serif; 
+}
+
+section {
+  scroll-margin-top: 20px;
+  padding-top: 60px;
+
+    @media (max-width: 768px) {
+    padding-top: 20px;
+  }
+}
+
+h1{
+  font-family: "Cormorant", serif;
+  font-weight: normal;
+  font-size: clamp(2.4rem, 3vw, 3.6rem);
+}
+
+h2,
+h3{
+  font-family: "Cormorant", serif;
+  font-weight: normal;
+  font-size: clamp(2rem, 2.5vw, 3.6rem);
+  display: block;
+  text-align: center;
+  padding: 4%;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 画像 */
+img {
+  max-width: 100%;
+  height: auto;
+  vertical-align: bottom; // 下の余白消し
+}

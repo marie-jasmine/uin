@@ -1,0 +1,54 @@
+@use "mixin" as m;
+
+.news {
+  padding: 100px 0;
+
+  .news__inner {
+    max-width: 600px;
+    margin: 0 auto;
+
+    .news__list {
+      margin-top: 60px;
+      border-top: 1px solid #dcdcdc;
+
+      .news__item {
+        display: flex;
+        align-items: center;
+        gap: 60px;
+
+        padding: 30px 0;
+
+        border-bottom: 1px solid #dcdcdc;
+
+        .news__date {
+          min-width: 30%;
+          font-size: 1.5\1rem;
+          color: #777;
+        }
+
+        .news__text {
+          font-size: 1.1rem;
+        }
+      }
+    }
+  }
+
+  @include m.tab {
+    padding: 50px 20px;
+  
+    .news__inner {
+      .news__list {
+        .news__item {
+          flex-direction: column;
+          text-align: center;
+          gap: 10px;
+        }
+  
+        .news__date {
+          min-width: auto;
+        }
+      }
+    }
+  }
+}
+
