@@ -29,19 +29,19 @@ $(function () {
   /*=================================================
   Collection スライドアップ
   ===================================================*/
-  const items = document.querySelectorAll(".collection__item, .style__item");
+  // const items = document.querySelectorAll(".collection__item, .style__item");
 
-  if (items.length > 0) {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-show");
-        }
-      });
-    });
+  // if (items.length > 0) {
+  //   const observer = new IntersectionObserver((entries) => {
+  //     entries.forEach((entry) => {
+  //       if (entry.isIntersecting) {
+  //         entry.target.classList.add("is-show");
+  //       }
+  //     });
+  //   });
 
-    items.forEach((item) => observer.observe(item));
-  }
+  //   items.forEach((item) => observer.observe(item));
+  // }
 
   /*=================================================
   To TOP
@@ -146,23 +146,23 @@ $(function () {
   /*=================================================
   ローディング画面
   ===================================================*/
-  window.addEventListener("load", () => {
-    const loading = document.getElementById("loading");
-    if (!loading) return;
+  // window.addEventListener("load", () => {
+  //   const loading = document.getElementById("loading");
+  //   if (!loading) return;
 
-    const hero = document.querySelector(".hero");
-    const logo = document.querySelector(".loading__inner img");
+  //   const hero = document.querySelector(".hero");
+  //   const logo = document.querySelector(".loading__inner img");
 
-    setTimeout(() => {
-      if (logo) logo.classList.add("is-hide");
+  //   setTimeout(() => {
+  //     if (logo) logo.classList.add("is-hide");
 
-      setTimeout(() => {
-        loading.classList.add("is-hide");
+  //     setTimeout(() => {
+  //       loading.classList.add("is-hide");
 
-        setTimeout(() => {
-          if (hero) hero.classList.add("is-show");
-        }, 300);
-      }, 300);
-    }, 1200);
-  });
+  //       setTimeout(() => {
+  //         if (hero) hero.classList.add("is-show");
+  //       }, 300);
+  //     }, 300);
+  //   }, 1200);
+  // });
 });

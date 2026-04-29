@@ -583,13 +583,9 @@ header.open .mask {
 .collection .collection__inner .collection__list .collection__item {
   text-align: center;
   /* スライドアップ用 */
-  opacity: 0;
+  opacity: 1;
   transform: translateY(60px);
   transition: opacity 1.2s ease, transform 1.2s ease, box-shadow 0.4s ease;
-}
-.collection .collection__inner .collection__list .collection__item.is-show {
-  opacity: 1;
-  transform: translateY(0);
 }
 .collection .collection__inner .collection__list .collection__item img {
   width: 100%;
@@ -673,13 +669,9 @@ header.open .mask {
   border-radius: 50px;
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
   /* スライドアップ用 */
-  opacity: 0;
+  opacity: 1;
   transform: translateY(60px);
   transition: opacity 1.2s ease, transform 1.2s ease, box-shadow 0.4s ease;
-}
-.style .style__inner .style__item.is-show {
-  opacity: 1;
-  transform: translateY(0);
 }
 .style .style__inner .style__item .style__image img {
   margin-top: 50px;
