@@ -17,17 +17,17 @@
         text-align: center;
 
         /* スライドアップ用 */
-        opacity: 0;
+        opacity: 1;
         transform: translateY(60px);
         transition:
           opacity 1.2s ease,
           transform 1.2s ease,
           box-shadow 0.4s ease;
 
-        &.is-show {
-          opacity: 1;
-          transform: translateY(0);
-        }
+        // &.is-show {
+        //   opacity: 1;
+        //   transform: translateY(0);
+        // }
 
         img {
           width: 100%;
